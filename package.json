@@ -13,7 +13,8 @@
 		"actionlint": "actionlint && zizmor .",
 		"format": "oxfmt",
 		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"react": "~19.3.1",
